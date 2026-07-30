@@ -1,3 +1,6 @@
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/35085e51-0a7a-4199-914e-8a042f28f808" />
+
+[Claude link](https://claude.ai/share/93dcb020-052e-4d42-8ee6-850dd25c0c1d)
 # Laravel 12 + Breeze + Google Sign-in
 
 A Laravel 12 project with Breeze authentication scaffolding and Google OAuth (Sign in with Google) integration using Laravel Socialite.
